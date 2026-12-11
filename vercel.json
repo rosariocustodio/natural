@@ -1,8 +1,6 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "rewrites": [
-    { "source": "/br", "destination": "/br/index.html" },
-    { "source": "/br/", "destination": "/br/index.html" },
     { "source": "/(.*)", "destination": "/index.html" }
   ]
 }
